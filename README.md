@@ -37,7 +37,7 @@ class ChayanKhatua:
         self.education = "B.Tech CSE (AI & ML) @ LPU · 2025–2029"
         self.work      = ["Freelance Full-Stack @ Stream Bird India",
                           "ex-Business Analyst Intern @ Internwave Edtech"]
-        self.building  = "Exoplanet detection — ISRO BAH 2025"
+        self.building  = ""
         self.wins      = ["🥇 FMS Hackathon 4.0 (Intl.)",
                           "🥇 IGNITE Hackathon 2025",
                           "🏅 Finalist — India Innovates 2026"]
@@ -84,9 +84,9 @@ class ChayanKhatua:
 
 | | Project | What it does | Stack | Status |
 |:-:|---|---|---|---|
-| 🩺 | [**SehatAI**](https://github.com/chayan2006) | Triages your symptoms and tells you whether to see a doctor or handle it with self-care | Python · AI/ML | ![](https://img.shields.io/badge/🏆_1st_Prize-FMS_4.0-FFD700?style=flat-square) |
-| 🩸 | [**Blood Donation Matcher**](https://github.com/chayan2006) | Finds and messages nearby donors when a hospital urgently needs blood | Python | ![](https://img.shields.io/badge/Deployed-success-2ea44f?style=flat-square) |
-| 📧 | [**AI Email Auto-Draft Responder**](https://github.com/chayan2006) | Drafts Gmail replies with a local LLM — nothing leaves your machine | Gmail API · OAuth 2.0 · Ollama (Phi-3) | ![](https://img.shields.io/badge/MLH-Code_Sample-265A8F?style=flat-square) |
+| 🩺 | [**SehatAI**](https://github.com/chayan2006/AI-Blood-Donation) | Triages your symptoms and tells you whether to see a doctor or handle it with self-care | Python · AI/ML | ![](https://img.shields.io/badge/🏆_1st_Prize-FMS_4.0-FFD700?style=flat-square) |
+| 🩸 | [**Blood Donation Matcher**](https://github.com/chayan2006/AI-Blood-Donation) | Finds and messages nearby donors when a hospital urgently needs blood | Python | ![](https://img.shields.io/badge/Deployed-success-2ea44f?style=flat-square) |
+| 📧 | [**AI Email Auto-Draft Responder**](https://github.com/chayan2006/email-automation-ai) | Drafts Gmail replies with a local LLM — nothing leaves your machine | Gmail API · OAuth 2.0 · Ollama (Phi-3) | ![](https://img.shields.io/badge/MLH-Code_Sample-265A8F?style=flat-square) |
 | 🧘 | [**Productive Life OS**](https://github.com/chayan2006) | Productivity app built on Kaizen, Ikigai, 5S, Hansei & Shoshin | React · TypeScript · Zustand | ![](https://img.shields.io/badge/In_Development-orange?style=flat-square) |
 | 🛰️ | [**Exoplanet Detection**](https://github.com/chayan2006) | Detects exoplanets from light-curve data for ISRO's Bharatiya Antariksh Hackathon 2025 | PyTorch | ![](https://img.shields.io/badge/In_Progress-blue?style=flat-square) |
 
